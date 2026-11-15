@@ -42,7 +42,7 @@ More: [See all screenshots](./screenshots/index.md)
 ### Development
 
 Check the [TODO](./TODO.md) list for upcoming features and fixes.  
-Found a bug or have a feature request? Please open an [ISSUE](https://github.com/CyanFroste/meowsic/issues) to get it fixed.  
+Found a bug or have a feature request? Please open an [ISSUE](https://github.com/CyanFroste/meowsic/issues) to get it fixed.
 
 Made with Rust, Tauri, Typescript and React.  
 Thanks to [lrclib.net](https://github.com/tranxuanthang/lrclib) for providing Lyrics API.
@@ -53,3 +53,10 @@ Copyright © 2025 Cyan Froste
 
 Meowsic is licensed under the Apache License, Version 2.0.  
 See the [LICENSE](./LICENSE) file for more details.
+
+#### Icons
+
+- <a href="https://www.flaticon.com/free-icons/cat" title="cat icons">Cat icons created by Icongeek26 - Flaticon</a>
+- <a href="https://www.flaticon.com/free-icons/witch" title="witch icons">Witch icons created by Icon Mela - Flaticon</a>
+- <a href="https://www.flaticon.com/free-icons/emoji" title="emoji icons">Emoji icons created by Magnific - Flaticon</a>
+- [Lucide Icons](https://lucide.dev/icons/)
